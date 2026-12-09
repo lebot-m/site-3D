@@ -42,7 +42,7 @@ renderer.toneMappingExposure = 0.05; // Baisse cette valeur si c'est encore trop
 // 6.1. Chargement du modèle GLTF/GLB
 const loader = new GLTFLoader();
 loader.load(
-  '../public/models/rue.glb',
+  'models/rue.glb',
   (gltf) => {
     const model = gltf.scene;
 
